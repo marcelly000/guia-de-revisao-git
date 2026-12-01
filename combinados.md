@@ -1,4 +1,5 @@
 # Combinados da dupla
 
-Dia de estudo: terça-feira 
+Dia de estudo: quinta-feira
+
 Horário: depois da aula
