@@ -9,3 +9,6 @@
 7. Fazer os ajustes solicitados.
 8. Após a aprovação, realizar o merge.
 9. Excluir a branch utilizada.
+### Importância da revisão de código
+
+A revisão de código é importante porque permite que outra pessoa analise as alterações antes de serem adicionadas à branch principal. Essa etapa ajuda a identificar possíveis erros, melhorar a organização do código e garantir que as mudanças estejam de acordo com o objetivo do projeto.
