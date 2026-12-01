@@ -12,6 +12,6 @@ Branch: Ramificação do projeto que permite trabalhar em alterações separadam
 
 Main: Branch principal do repositório, que normalmente reúne a versão considerada oficial do projeto.
 
-Merge: Processo de unir as alterações feitas em uma branch com outra branch.
+Merge: Processo de integrar as alterações feitas em uma branch a outra, reunindo o trabalho desenvolvido em diferentes ramificações do projeto.
 
 Pull Request (PR): Solicitação para que as alterações de uma branch sejam revisadas e, se aprovadas, incorporadas a outra branch.
